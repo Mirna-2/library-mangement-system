@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "library mangement system": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
